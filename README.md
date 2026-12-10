@@ -44,7 +44,6 @@
 
 - 邮箱 [yunxuanwu@m5stack.com](mailto:yunxuanwu@m5stack.com)
 - Hugging Face [@yunyu1258](https://huggingface.co/yunyu1258)
-- 研究记录 [research.yunxuanwu.top](http://research.yunxuanwu.top:30080/)
 
 <details>
 <summary><b>English</b></summary>
