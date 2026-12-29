@@ -20,7 +20,7 @@
 国产 NPU 推理优化 · 端侧多模态 · Agent 编排与工具化 · 嵌入式硬件验证
 
 <!-- STATS:START -->
-**70** 个公开仓库 · **31** followers · 最近活动 2026-12-26 · 数据由 GitHub Actions 每日刷新
+**70** 个公开仓库 · **31** followers · 最近活动 2026-12-29 · 数据由 GitHub Actions 每日刷新
 <!-- STATS:END -->
 
 > 一个说明：我的主要产出在公司与私有仓库里（chatbot、AIFlow、内部 Agent 工具链），GitHub 的公开统计看不到这些。近一年 591 次贡献中有 **272 次（46%）发生在私有仓库**（2026-12 核实），上面那行只代表开源侧。
@@ -31,7 +31,7 @@
 | 项目 | 说明 | 语言 | Stars | 最近更新 |
 | --- | --- | --- | :---: | :---: |
 | [**SpeechDenoiser**](https://github.com/yuyun2000/SpeechDenoiser) | 实时语音降噪，ONNX 推理，可跑在端侧 | Python | **121** | 2024-08-16 |
-| [**m5doc_mcp**](https://github.com/yuyun2000/m5doc_mcp) | M5Stack 官方文档的 MCP 服务器 | Python | **1** | 2026-12-26 |
+| [**m5doc_mcp**](https://github.com/yuyun2000/m5doc_mcp) | M5Stack 官方文档的 MCP 服务器 | Python | **1** | 2026-12-29 |
 | [**M5Stack-Skills**](https://github.com/yuyun2000/M5Stack-Skills) | M5Stack 的 Agent Skills 集合（UIFlow2 / 嵌入式 UI / 固件检索） | Python | **0** | 2026-12-26 |
 | [**m5stack-schematics-text**](https://github.com/yuyun2000/m5stack-schematics-text) | M5Stack 系列原理图的文本化描述，便于检索与复用 | Python | **1** | 2026-09-11 |
 | [**sd15-to-ax8850-deploy**](https://github.com/yuyun2000/sd15-to-ax8850-deploy) | Stable Diffusion 1.5 转换并部署到 AX8850 | Python | **1** | 2025-11-26 |
